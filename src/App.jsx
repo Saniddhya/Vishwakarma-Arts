@@ -61,7 +61,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="#contact"
+            href="https://wa.me/+919303703648"
             className="bg-gold text-black px-6 py-2.5 rounded-full font-bold uppercase text-sm tracking-wider hover:bg-gold-hover transition-all golden-glow"
           >
             Get Quote
@@ -95,7 +95,7 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="https://wa.me/9303703648"
+                href="https://wa.me/+919303703648"
                 onClick={() => setIsMenuOpen(false)}
                 className="bg-gold text-black px-8 py-3 rounded-full font-bold uppercase tracking-wider transition-all"
               >
@@ -140,10 +140,10 @@ const Hero = () => (
           Unlock high-precision industrial cutting for interior designers, architects, and manufacturers. Since 2018, we've delivered quality that defines excellence.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
-          <a href="https://wa.me/9303703648" target="_blank" rel="noopener noreferrer" className="bg-gold text-black px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-gold-hover transition-all flex items-center justify-center gap-3 group">
+          <a href="https://wa.me/+919303703648" target="_blank" rel="noopener noreferrer" className="bg-gold text-black px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-gold-hover transition-all flex items-center justify-center gap-3 group">
             Get Free Quote <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
           </a>
-          <a href="https://wa.me/9303703648" target="_blank" rel="noopener noreferrer" className="border border-white/20 backdrop-blur-sm px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-white/10 transition-all flex items-center justify-center gap-3">
+          <a href="https://wa.me/+919303703648" target="_blank" rel="noopener noreferrer" className="border border-white/20 backdrop-blur-sm px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-white/10 transition-all flex items-center justify-center gap-3">
             <MessageCircle size={20} className="text-gold" /> WhatsApp Now
           </a>
         </div>
@@ -435,7 +435,7 @@ const Footer = () => (
 
 const WhatsAppButton = () => (
   <a
-    href="https://wa.me/9303703648?text=Hello%20Vishwakarma%20Arts,%20I%20want%20to%20enquire%20about%20CNC/Laser%20cutting%20work."
+    href="https://wa.me/+919303703648?text=Hello%20Vishwakarma%20Arts,%20I%20want%20to%20enquire%20about%20CNC/Laser%20cutting%20work."
     target="_blank"
     rel="noopener noreferrer"
     className="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center group"
